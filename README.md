@@ -7,6 +7,20 @@ Overlay para a Expedition do Path of Exile 2, só para Windows. Ele lê a tela c
 
 Ele só lê os pixels da tela. Não lê a memória do jogo, não envia teclas nem cliques e não usa a área de transferência.
 
+## Como fica
+
+Island Rumours, com o tier e a zona ao lado de cada rumour:
+
+![Etiquetas ao lado dos Island Rumours](imagens/rumours.jpg)
+
+Lista do remnant, com o preço de cada recompensa e uma estrela na mais cara:
+
+![Preços ao lado das recompensas do remnant](imagens/remnant-precos.jpg)
+
+Recompensas "Unique ...", com os únicos mais caros daquele tipo:
+
+![Únicos mais caros de cada tipo](imagens/remnant-unicos.jpg)
+
 ## Como instalar
 
 1. Baixe o zip da [versão mais recente](../../releases/latest).
